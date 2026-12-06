@@ -1,5 +1,12 @@
-# Building with Grok
+# Insurtech with Grok
 
-Personal experiments building assistants and small tools with Grok.
+Experiments using Grok to explore insurtech ideas: reading insurance
+regulations, comparing products, and prototyping simple tools for
+customers and insurers.
 
 Work in progress. More to come.
+
+
+
+
+
